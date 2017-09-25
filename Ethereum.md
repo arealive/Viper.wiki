@@ -6,4 +6,4 @@ Interestingly, the role of the customer (which is currently populated by humans)
 
 Ethereum in 2016 is where bitcoin was in 2010 – raw infrastructure, lack of developers, and plenty of skeptics. <sup>1</sup> 
 
-[1] [https://www.diginomics.com/2016/03/07/ethereum-virtual-machine/][https://www.diginomics.com/2016/03/07/ethereum-virtual-machine/]
+[1] [https://www.diginomics.com/2016/03/07/ethereum-virtual-machine/](https://www.diginomics.com/2016/03/07/ethereum-virtual-machine/)
