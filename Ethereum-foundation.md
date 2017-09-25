@@ -1,0 +1,1 @@
+Funds and organizes development of Ethereum. Organized the 2014 presale of ether tokens.
