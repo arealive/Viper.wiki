@@ -8,4 +8,8 @@ Viper is an experimental programming language that aims for some of the followin
 - Language and compiler simplicity - the language and the compiler implementation should strive to be simple.
 - Auditability - Viper code should be maximally human-readable. Furthermore, it should be maximally difficult to write misleading code. Simplicity for the reader is more important than simplicity for the writer, and simplicity for readers with low prior experience with Viper (and low prior experience with programming in general) is particularly important.<sup>1</sup>
 
+Viper is statically typed.<sup>2</sup>
+
 [1] [https://github.com/Ethereum/Viper](https://github.com/Ethereum/Viper)
+
+[2] [https://eth-viper.readthedocs.io/en/latest/types.html](https://eth-viper.readthedocs.io/en/latest/types.html)
