@@ -1,0 +1,1 @@
+A smart contract is a state machine.
