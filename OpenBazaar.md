@@ -1,0 +1,3 @@
+A decentralized market organized by OB1, OB1's COO Sam Patterson explained the goals behind OpenBazaar's feature launch: "Existing centralized marketplaces like Amazon and eBay have had decades to build up an impressive suite of features for their users. Our first release has the advantage of 0% fees and using Bitcoin, but it will be a long time before we are as feature-rich as the big platforms."
+
+[1] [https://en.wikipedia.org/wiki/OpenBazaar](https://en.wikipedia.org/wiki/OpenBazaar)
