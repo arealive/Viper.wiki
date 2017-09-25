@@ -1,1 +1,1 @@
-Welcome to the Viper wiki!
+Welcome to the [Viper](Viper) wiki!
