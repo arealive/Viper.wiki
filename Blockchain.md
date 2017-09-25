@@ -1,0 +1,3 @@
+A blockchain is a continuously growing list of records, called blocks, which are linked and secured using cryptography. Each block typically contains a hash pointer as a link to a previous block, a timestamp and transaction data...Blocks hold batches of valid transactions that are hashed and encoded into a Merkle tree.<sup>1</sup>
+
+[1] (https://en.wikipedia.org/wiki/Blockchain)[https://en.wikipedia.org/wiki/Blockchain]
