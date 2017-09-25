@@ -2,4 +2,3 @@ Viper is a [smart contract](Smart-contract) language written in Python for the [
 
 It was created by vitaly Buterin out of frustration with [Serpent](Serpent).
 
-[1] [Serpent](https://github.com/ethereum/wiki/wiki/Serpent)
