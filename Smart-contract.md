@@ -1,1 +1,1 @@
-A smart contract is a state machine.
+A smart contract is a state machine, intended to facilitate, verify, or enforce the negotiation or performance of a contract. <sup>1</sup>
