@@ -1,0 +1,1 @@
+Viper is a [smart contract](smartcontract.md) language written in Python for the Ethereum blockchain network.
