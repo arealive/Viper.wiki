@@ -19,3 +19,6 @@ In it’s current state, [PyEthereum](PyEthereum) is not this library."
 4.    PyEthereum can be configured and made modular in some ways but there is zero documentation on how to do this and it is limited.<sup>1</sup>
 
 [1] <https://medium.com/@pipermerriam/py-evm-part-1-origins-25d9ad390b>
+
+## External links
+<https://github.com/pipermerriam/py-evm>
