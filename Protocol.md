@@ -26,4 +26,6 @@ Messages are sent and received on communicating systems to establish communicati
 - Sequence control. 
 - Flow control 
 
-Protocols and programming languages
+[1] https://en.wikipedia.org/wiki/Cryptographic_protocol
+
+[2] https://en.wikipedia.org/wiki/Communications_protocol
