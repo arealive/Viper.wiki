@@ -5,3 +5,7 @@
 <https://lightrains.com/blogs/setup-local-ethereum-blockchain-private-testnet>
 
 <https://lightrains.com/blogs/setup-parity-private-blockchains>
+
+<https://media.consensys.net/how-to-build-a-private-ethereum-blockchain-fbf3904f337>
+
+[Azure Ethereum consortium blockchain](https://koukia.ca/create-a-private-ethereum-consorium-blockchain-in-azure-3667185276b5)
