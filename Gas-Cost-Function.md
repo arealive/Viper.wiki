@@ -1,9 +1,9 @@
 
     Operation   Gas     Function
-    step 	1 	Default amount of gas to pay for an execution cycle.
-    stop  	0 	Nothing paid for the SUICIDE operation.
-    sha3  	20  	Paid for a SHA3 operation.
-    sload  	20  	Paid for a SLOAD operation.
+    step 		1 	Default amount of gas to pay for an execution cycle.
+    stop  		0 	Nothing paid for the SUICIDE operation.
+    sha3  		20  	Paid for a SHA3 operation.
+    sload  		20  	Paid for a SLOAD operation.
     sstore  	100  	Paid for a normal SSTORE operation (doubled or waived sometimes).
     balance  	20  	Paid for a BALANCE operation
     create  	100  	Paid for a CREATE operation
