@@ -4,7 +4,7 @@ Truffle will create all the files for an example project, including contracts fo
 
 ## References
 
-1. <https://blog.zeppelin.solutions/the-hitchhikers-guide-to-smart-contracts-in-ethereum-848f08001f05>
+[1] <https://blog.zeppelin.solutions/the-hitchhikers-guide-to-smart-contracts-in-ethereum-848f08001f05>
 
 ## External links
 
