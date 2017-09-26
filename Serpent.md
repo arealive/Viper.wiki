@@ -8,10 +8,12 @@ So how do you code in Serpent? The first step is to set up the development and e
 
 #### 
 
-From the readme:
+From the readme<sup>3</sup>:
 
 > Being a low-level language, Serpent is NOT RECOMMENDED for building applications unless you really really know what you're doing. The creator recommends Solidity as a default choice, LLL if you want close-to-the-metal optimizations, or Viper if you like its features though it is still experimental.
 
 [1] [https://github.com/ethereum/wiki/wiki/Serpent](https://github.com/ethereum/wiki/wiki/Serpent)
 
 [2] <https://blog.ethereum.org/2014/04/10/pyethereum-and-serpent-programming-guide/>
+
+[3] https://github.com/ethereum/serpent
