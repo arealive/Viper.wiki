@@ -4,13 +4,13 @@ The intent of the Serpent language is to make programming smart contracts and de
 
 #### Deprecation
 
-In July 2017 Buterin tweeted:<sup>2</sup>
+In July 2017 Buterin tweeted:
 
-> PSA: I now consider Serpent outdated tech; not nearly enough safety protections by current standards. See readme:
+> PSA: I now consider Serpent outdated tech; not nearly enough safety protections by current standards. See readme: <sup>2</sup>
 
-From the readme<sup>3</sup>:
+From the readme:
 
-> Being a low-level language, Serpent is NOT RECOMMENDED for building applications unless you really really know what you're doing. The creator recommends Solidity as a default choice, LLL if you want close-to-the-metal optimizations, or Viper if you like its features though it is still experimental.
+> Being a low-level language, Serpent is NOT RECOMMENDED for building applications unless you really really know what you're doing. The creator recommends Solidity as a default choice, LLL if you want close-to-the-metal optimizations, or Viper if you like its features though it is still experimental. <sup>3</sup>
 
 [1] [https://github.com/ethereum/wiki/wiki/Serpent](https://github.com/ethereum/wiki/wiki/Serpent)
 
