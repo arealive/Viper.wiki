@@ -4,7 +4,7 @@ Ripple’s value proposition to banking clients is cheaper rates and faster tran
 
 Garlinghouse gives the pitch to banks this way: “If your customer wants to send yen to Japan, you are captive to the correspondent banking network and your customer has a bad experience and you, as a bank, have to endure cost to transmit that money.”
 
-Ripple’s Consensus Ledger can process 1,000 transactions per second, and settles an international payment in three seconds on average. (He compares that to the bitcoin blockchain, which has slowed recently to two hours per transaction, creating a debate over block size; to be fair, both speeds are much faster than sending money with a traditional clearinghouse like Western Union.)
+Ripple’s Consensus Ledger can process 1,000 transactions per second, and settles an international payment in three seconds on average. (He compares that to the bitcoin blockchain, which has slowed recently to two hours per transaction, creating a debate over block size; to be fair, both speeds are much faster than sending money with a traditional [clearinghouse](Clearinghouse) like Western Union.)
 
 Ripple can also be used for in-country payments; many of the banks in Japan are using Ripple for domestic payments due to the sluggishness of the [local payments network](Local-payments-network) there. But for the most part, Ripple is focusing on cross-border payments because that’s the biggest pain point for banks and banking customers.
 
