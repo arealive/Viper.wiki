@@ -11,3 +11,19 @@ Cryptographic protocols are widely used for secure application-level data transp
 - Secure multi-party computation
 
 For example, Transport Layer Security (TLS) is a cryptographic protocol that is used to secure web (HTTP/HTTPS) connections.<sup>1</sup>
+
+Protocols are to communications what algorithms or programming languages are to computations.
+
+Messages are sent and received on communicating systems to establish communications. Protocols should therefore specify rules governing the transmission. In general, much of the following should be addressed:
+- Data formats for data exchange. 
+- Address formats for data exchange
+- Address mapping. 
+- Routing. 
+- Detection of transmission errors 
+- Acknowledgements of correct reception 
+- Loss of information
+- Direction of information flow 
+- Sequence control. 
+- Flow control 
+
+Protocols and programming languages
