@@ -2,7 +2,7 @@ For security purposes, three independent full-node wallet implementations were o
 
 1. [Geth](Geth)
 2. [Eth](Eth)
-3. [Pyethapp](Pyethapp)
+3. [Pyethapp](Pyethapp) leverages [pyethereum](PyEthereum) and [pydevp2p]Pydevp2p
 
 The clients have almost identical functionality, so the one you pick is left to personal choice on platform, language and what your planned use is for the network.
 
