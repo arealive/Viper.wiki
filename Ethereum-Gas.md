@@ -10,6 +10,10 @@ Because of the volatile and rapidly-changing nature of Ether pricing, it would b
 
 Insufficient gas in the Gas Limit will result in a failed transaction, the fee paid will be lost, but the ether transferred never leaves the wallet since the blockchain was never updated.<sup>3</sup>
 
+## External links
+
+<https://ethereum.gitbooks.io/frontier-guide/content/costs.html>
+
 [1] [https://www.cryptocompare.com/coins/guides/what-is-the-gas-in-ethereum/](https://www.cryptocompare.com/coins/guides/what-is-the-gas-in-ethereum/)
 
 [2] [https://what-is-ethereum.org/2017/07/14/what-is-gas-in-ethereum/](https://what-is-ethereum.org/2017/07/14/what-is-gas-in-ethereum/)
