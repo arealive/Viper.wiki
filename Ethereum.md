@@ -7,3 +7,5 @@ Interestingly, the role of the customer (which is currently populated by humans)
 By default, the Ethereum execution environment is lifeless; nothing happens and the state of every account remains the same. However, any user can trigger an action by sending a transaction from an externally owned account, setting Ethereum's wheels in motion. If the destination of the transaction is another [EOA](Ethereum-accounts), then the transaction may transfer some ether but otherwise does nothing. However, if the destination is a contract, then the contract in turn activates, and automatically runs its code.<sup>2</sup>
 
 [1] [https://www.diginomics.com/2016/03/07/ethereum-virtual-machine/](https://www.diginomics.com/2016/03/07/ethereum-virtual-machine/)
+
+[2] [https://github.com/ethereum/wiki/wiki/Ethereum-Development-Tutorial](https://github.com/ethereum/wiki/wiki/Ethereum-Development-Tutorial)
