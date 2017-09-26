@@ -107,6 +107,6 @@ f0s: System operations
     0xf3    RETURN          Halt execution returning output data
     0xf4    DELEGATECALL    Message-call into this account with an alternative account's code, but persisting the current values for `sender` and `value`
 
-Halt Execution, Mark for deletion
+Halt Execution, Mark for deletion:
 
     0xff    SELFDESTRUCT    Halt execution and register account for later deletion
