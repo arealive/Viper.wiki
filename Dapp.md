@@ -1,4 +1,4 @@
-Dapp is an abbreviated form for decentralized application. It is an (Ethereum account)[Ethereum-account] controlled by code, and executed in the (EVM)[EVM].
+Dapp is an abbreviated form for decentralized application. It is an (Ethereum account)[Ethereum-account] controlled by code, and executed in the [EVM](Ethereum-Virtual-Machine).
 
 A dapp has its backend code running on a decentralized peer-to-peer network. Contrast this with an app where the backend code is running on centralized servers.
 
