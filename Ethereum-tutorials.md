@@ -11,3 +11,5 @@
 [Azure Ethereum consortium blockchain](https://koukia.ca/create-a-private-ethereum-consorium-blockchain-in-azure-3667185276b5)
 
 [JP Morgan Chase Quorum examples](https://github.com/jpmorganchase/quorum-examples/tree/master/examples/7nodes)
+
+[Pyethereum and Serpent Programming Guide](https://blog.ethereum.org/2014/04/10/pyethereum-and-serpent-programming-guide)
