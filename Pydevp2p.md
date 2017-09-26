@@ -1,4 +1,4 @@
-Pydevp2p is the p2p networking library, used in the ethereum client [pyethapp](Pyethapp). 
+pydevp2p is the p2p networking library, used in the ethereum client [pyethapp](Pyethapp). 
 
 Features node discovery for and transport of multiple services over multiplexed and encrypted connections.
 
