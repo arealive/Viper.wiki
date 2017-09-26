@@ -1,4 +1,4 @@
-Taking a high level look under the hood at the privacy part of Monero's protocol, [Monero core developer] Spagni said there are basically three components to it.
+Taking a high level look under the hood at the privacy part of Monero's protocol, [core developer] Spagni said there are basically three components to it.
 
 The first involves outputs. So in terms of who you are paying, Monero uses something called dual-key stealth addresses. When paying an address with Bitcoin, you can see that address on the blockchain using a block explorer. But Monero uses some non-interactive cryptography between the sender and the recipient without the recipient needing to do anything, which computes a destination, and that destination has a random value.
 
