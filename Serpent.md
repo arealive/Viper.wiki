@@ -4,7 +4,7 @@ The intent of the Serpent language is to make programming smart contracts and de
 
 #### Deprecation
 
-In July 2017 Buterin tweeted:
+In July 2017 Buterin tweeted:<sup>2</sup>
 
 > PSA: I now consider Serpent outdated tech; not nearly enough safety protections by current standards. See readme:
 
@@ -14,6 +14,6 @@ From the readme<sup>3</sup>:
 
 [1] [https://github.com/ethereum/wiki/wiki/Serpent](https://github.com/ethereum/wiki/wiki/Serpent)
 
-[2] <https://blog.ethereum.org/2014/04/10/pyethereum-and-serpent-programming-guide/>
+[2] https://twitter.com/VitalikButerin/status/886400133667201024
 
 [3] https://github.com/ethereum/serpent
