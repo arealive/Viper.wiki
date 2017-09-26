@@ -1,3 +1,4 @@
+Some operations and their gas cost:<sup>1</sup>
 
     Operation   	Gas     Function
     step 		1 	Default amount of gas to pay for an execution cycle.
@@ -13,3 +14,4 @@
     transaction 	500  	Paid for every transaction
 
 
+[1] [https://www.cryptocompare.com/coins/guides/what-is-the-gas-in-ethereum/](https://www.cryptocompare.com/coins/guides/what-is-the-gas-in-ethereum/)
