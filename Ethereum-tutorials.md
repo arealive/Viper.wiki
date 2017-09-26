@@ -9,3 +9,5 @@
 <https://media.consensys.net/how-to-build-a-private-ethereum-blockchain-fbf3904f337>
 
 [Azure Ethereum consortium blockchain](https://koukia.ca/create-a-private-ethereum-consorium-blockchain-in-azure-3667185276b5)
+
+[JP Morgan Chase Quorum examples](https://github.com/jpmorganchase/quorum-examples/tree/master/examples/7nodes)
