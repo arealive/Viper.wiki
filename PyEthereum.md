@@ -7,4 +7,5 @@ The PyEthereum source code was written quickly (and skillfully) to serve a purpo
 PyEthereum is an amazing library. It has good test coverage and is reasonably fast (for a language like Python). It has a wealth of useful utility functions for things like generating addresses from private keys. It comes with an extremely useful test EVM which has been key to most python development of Ethereum applications. Many of us in the python community have Vitalik to thank for creating the library that has been at the core of our other python code for the last 3 years.<sup>2</sup>
 
 [1] <https://github.com/ethereum/pyethapp>
+
 [2] <https://medium.com/@pipermerriam/py-evm-part-1-origins-25d9ad390b>
