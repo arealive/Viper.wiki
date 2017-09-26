@@ -12,14 +12,10 @@ A dapp/contract generally serve four purposes:
 
 - Manage an ongoing contract or relationship between multiple users. Examples of this include a financial contract, an escrow with some particular set of mediators, or some kind of insurance. 
 
-- Provide functions to other contracts; essentially serving as a software library.
-
-
-
-
-
-
+- Provide functions to other contracts; essentially serving as a software library.<sup>2</sup>
 
 
 
 [1] [https://ethereum.stackexchange.com/questions/383/what-is-a-dapp](https://ethereum.stackexchange.com/questions/383/what-is-a-dapp)
+
+[2] [https://github.com/ethereum/wiki/wiki/Ethereum-Development-Tutorial](https://github.com/ethereum/wiki/wiki/Ethereum-Development-Tutorial)
