@@ -1,0 +1,3 @@
+At its most basic, a fork is what happens when a blockchain diverges into two potential paths forward — either with regard to a network’s transaction history or a new rule in deciding what makes a transaction valid. But forks also can be willingly introduced to the network. This occurs when developers seek to change the rules the software uses to decide whether a transaction is valid or not.
+
+[1] <https://lightrains.com/blogs/what-is-meant-by-forking-blockchain>
