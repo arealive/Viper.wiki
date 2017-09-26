@@ -24,7 +24,9 @@ Messages are sent and received on communicating systems to establish communicati
 - Loss of information
 - Direction of information flow 
 - Sequence control. 
-- Flow control 
+- Flow control <sup>2</sup>
+
+#### References
 
 [1] https://en.wikipedia.org/wiki/Cryptographic_protocol
 
