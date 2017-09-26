@@ -1,4 +1,4 @@
-Serpent is one of the high-level programming languages used to write Ethereum contracts. The language, as suggested by its name, is designed to be very similar to Python.<sup>1</sup>
+Serpent is one of the high-level programming languages used to write [Ethereum contracts](Dapp). The language, as suggested by its name, is designed to be very similar to Python.<sup>1</sup>
 
 The intent of the Serpent language is to make programming smart contracts and decetralized applications in Ethereum as easy as programming boring command line apps is in Python. The language is designed to be maximally clean and maximally simple, combining the benefits of a compiled language with an easy-to-use coding experience. Just the logic, and nothing but the logic. Unfortunately, floating point numbers are missing, as are higher-order constructs like list comprehensions and closures, but aside from that Serpent has basically everything that you need.
 
