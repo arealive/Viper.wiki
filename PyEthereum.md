@@ -9,3 +9,7 @@ PyEthereum is an amazing library. It has good test coverage and is reasonably fa
 [1] <https://github.com/ethereum/pyethapp>
 
 [2] <https://medium.com/@pipermerriam/py-evm-part-1-origins-25d9ad390b>
+
+#### External links
+
+https://github.com/ethereum/pyethereum
