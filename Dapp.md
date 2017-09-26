@@ -1,10 +1,10 @@
-DApp is an abbreviated form for decentralized application.
+Dapp is an abbreviated form for decentralized application.
 
 A dapp has its backend code running on a decentralized peer-to-peer network. Contrast this with an app where the backend code is running on centralized servers.
 
 A dapp can have frontend code and user interfaces written in any language (just like an app) that can make calls to its backend. Furthermore, its frontend can be hosted on decentralized storage such as [Swarm](Swarm) or [IPFS](IPFS).<sup>1</sup>
 
-A dapp/contracts generally serve four purposes:
+A dapp/contract generally serve four purposes:
 
 - Maintain a data store representing something which is useful to either other contracts or to the outside world; 
 
