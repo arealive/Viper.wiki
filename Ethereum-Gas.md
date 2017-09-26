@@ -8,6 +8,10 @@ Ethereum contracts can run instruction sets that are much more capable than thos
 
 Because of the volatile and rapidly-changing nature of Ether pricing, it would be difficult to place an execution cost on a smart contract using Ether. To subdue the uncertainty of Ether pricing, the Ethereum protocol allows a transaction initiator to specify their own gas price as a bid to have their application run on the Ethereum Virtual Machine (EVM).<sup>2</sup>
 
+Insufficient gas in the Gas Limit will result in a failed transaction, the fee paid will be lost, but the ether transferred never leaves the wallet since the blockchain was never updated.<sup>3</sup>
+
 [1] [https://www.cryptocompare.com/coins/guides/what-is-the-gas-in-ethereum/](https://www.cryptocompare.com/coins/guides/what-is-the-gas-in-ethereum/)
 
 [2] [https://what-is-ethereum.org/2017/07/14/what-is-gas-in-ethereum/](https://what-is-ethereum.org/2017/07/14/what-is-gas-in-ethereum/)
+
+[3] [https://steemit.com/ethereum/@tomshwom/ethereum-gas-how-it-works](https://steemit.com/ethereum/@tomshwom/ethereum-gas-how-it-works)
