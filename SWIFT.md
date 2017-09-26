@@ -2,4 +2,6 @@ The Society for Worldwide Interbank Financial Telecommunication (SWIFT) provides
 
 The majority of international interbank messages use the SWIFT network. As of 2015, SWIFT linked more than 11,000 financial institutions in more than 200 countries and territories, who were exchanging an average of over 15 million messages per day (compared to an average of 2.4 million daily messages in 1995).[1] SWIFT transports financial messages in a highly secure way but does not hold accounts for its members and does not perform any form of [clearing](Clearing) or [settlement](Settlement).<sup>1</sup>
 
+SWIFT does not facilitate funds transfer: rather, it sends payment orders, which must be settled by [correspondent accounts](Correspondent-accounts) that the institutions have with each other. 
+
 [1] [https://en.wikipedia.org/wiki/Society_for_Worldwide_Interbank_Financial_Telecommunication](https://en.wikipedia.org/wiki/Society_for_Worldwide_Interbank_Financial_Telecommunication)
