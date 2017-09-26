@@ -1,5 +1,9 @@
+The code that the EVM executes, often referred to as bytecode, is made up of many individual opcodes. An opcode is the smallest unit of computation. Opcodes are normally referenced by their mnemonic name but are canonically represented by a hexidecimal number.<sup>1</sup>
+
+EVM execution involves iterating over some bytecode, executing each opcode until execution is complete. The specifics of how each opcode executes are what define the baseline functionality of the EVM. Higher level languages like Solidity compile down to EVM bytecode, translating the code you’ve written into a list of opcodes that represent the same application logic.
+
 Computation in the [EVM](Ethereum-Virtual-Machine) is done using a stack-based bytecode language that is like a cross between Bitcoin Script, traditional assembly and Lisp (the Lisp part being due to the recursive message-sending functionality). A program in EVM is a sequence of opcodes, for example:
-<sup>1</sup>
+<sup>2</sup>
 
     PUSH1 0 CALLDATALOAD SLOAD NOT PUSH1 9 JUMPI STOP JUMPDEST PUSH1 32 CALLDATALOAD PUSH1 0 CALLDATALOAD SSTORE
 
@@ -118,6 +122,6 @@ Halt Execution, Mark for deletion:
 
     0xff    SELFDESTRUCT    Halt execution and register account for later deletion
 
-
-[1] [https://github.com/ethereum/wiki/wiki/Ethereum-Development-Tutorial](https://github.com/ethereum/wiki/wiki/Ethereum-Development-Tutorial)
-[2] Yellow paper
+[1] <https://medium.com/@pipermerriam/py-evm-part-2-opcodes-425177e331a6>
+[2] [https://github.com/ethereum/wiki/wiki/Ethereum-Development-Tutorial](https://github.com/ethereum/wiki/wiki/Ethereum-Development-Tutorial)
+[3] <https://github.com/ethereum/yellowpaper>
