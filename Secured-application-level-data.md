@@ -7,3 +7,8 @@ TCP/IP and Block Chain protocols differ: TCP/IP is a COMMUNICATIONS protocol, wh
 [1] https://en.wikipedia.org/wiki/Application_layer
 
 [2] https://www.wired.com/insights/2015/01/block-chain-2-0/
+
+
+#### See also
+
+[Protocol](Protocol)
