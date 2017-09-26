@@ -14,6 +14,8 @@ Insufficient gas in the Gas Limit will result in a failed transaction, the fee p
 
 <https://ethereum.gitbooks.io/frontier-guide/content/costs.html>
 
+***
+
 [1] [https://www.cryptocompare.com/coins/guides/what-is-the-gas-in-ethereum/](https://www.cryptocompare.com/coins/guides/what-is-the-gas-in-ethereum/)
 
 [2] [https://what-is-ethereum.org/2017/07/14/what-is-gas-in-ethereum/](https://what-is-ethereum.org/2017/07/14/what-is-gas-in-ethereum/)
