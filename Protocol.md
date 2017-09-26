@@ -8,7 +8,7 @@ Cryptographic protocols are widely used for secure application-level data transp
 - [Secured application-level data](Secured-application-level-data) transport
 - [Non-repudiation](Non-repudiation) methods
 - [Secret sharing](Secret-sharing) methods
-- Secure multi-party computation
+- [Secure-multi-party-computation](Secure-multi-party-computation)
 
 For example, Transport Layer Security (TLS) is a cryptographic protocol that is used to secure web (HTTP/HTTPS) connections.<sup>1</sup>
 
