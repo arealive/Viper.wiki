@@ -11,7 +11,7 @@ It was inspired by an implied need for Python developers who need a sturdy found
 
 "Things like new opcodes should not require code changes to the core codebase. In fact, I would posture that every protocol change to date since the Frontier network went live should have been implementable without making core changes to the codebase. We need an EVM implementation not only allows, but encourages extensibility and modularity as first class features.
 
-In it’s current state, PyEthereum is not this library."
+In it’s current state, [PyEthereum](PyEthereum) is not this library."
 
 1.    PyEthereum has roughly zero documentation.
 2.    PyEthereum has no distinction between public and private APIs
