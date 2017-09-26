@@ -1,3 +1,10 @@
+Computation in the [EVM](Ethereum-Virtual-Machine) is done using a stack-based bytecode language that is like a cross between Bitcoin Script, traditional assembly and Lisp (the Lisp part being due to the recursive message-sending functionality). A program in EVM is a sequence of opcodes, for example:
+<sup>1</sup>
+
+    PUSH1 0 CALLDATALOAD SLOAD NOT PUSH1 9 JUMPI STOP JUMPDEST PUSH1 32 CALLDATALOAD PUSH1 0 CALLDATALOAD SSTORE
+
+Here are is a list of opcodes, from the Ethereum Yellow Paper:
+
 0s: Stop and Arithmetic Operations
 
     0x00    STOP        Halts execution
@@ -110,3 +117,7 @@ f0s: System operations
 Halt Execution, Mark for deletion:
 
     0xff    SELFDESTRUCT    Halt execution and register account for later deletion
+
+
+[1] [https://github.com/ethereum/wiki/wiki/Ethereum-Development-Tutorial](https://github.com/ethereum/wiki/wiki/Ethereum-Development-Tutorial)
+[2] Yellow paper
