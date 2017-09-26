@@ -1,3 +1,5 @@
+[Correspondent accounts](Correspondent-accounts) are often called nostro and vostro accounts.
+
 In normal usage:
 
 - A nostro account will be in foreign currency (it is a record of funds held by a bank in another country in the currency of that country) i.e. a bank in country A keeping a record of money held by a bank in country B, in the currency of country B.
