@@ -7,9 +7,9 @@
     sstore  	100  	Paid for a normal SSTORE operation (doubled or waived sometimes).
     balance  	20  	Paid for a BALANCE operation
     create  	100  	Paid for a CREATE operation
-    call  	20  	Paid for a CALL operation.
+    call  		20  	Paid for a CALL operation.
     memory  	1 	Paid for every additional word when expanding memory
     txdata  	5  	Paid for every byte of data or code for a transaction
-    transaction 500  	Paid for every transaction
+    transaction 	500  	Paid for every transaction
 
 
