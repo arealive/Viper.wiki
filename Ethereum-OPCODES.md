@@ -1,4 +1,3 @@
-`
 0s: Stop and Arithmetic Operations
 
 0x00    STOP        Halts execution
@@ -111,5 +110,3 @@ f0s: System operations
 Halt Execution, Mark for deletion
 
 0xff    SELFDESTRUCT    Halt execution and register account for later deletion
-
-`
