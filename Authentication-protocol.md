@@ -6,3 +6,5 @@ The task of the authentication protocol is to specify the exact series of steps 
 All the included parties have to follow the protocol.
 - A protocol has to be unambiguous - each step must be defined precisely.
 - A protocol must be complete - must include a specified action for every possible situation.
+
+[1] https://en.wikipedia.org/wiki/Authentication_protocol
