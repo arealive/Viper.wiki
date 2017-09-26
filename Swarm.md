@@ -4,6 +4,10 @@ From the end user's perspective, Swarm is not that different from WWW, except th
 
 As of December 2016, a Swarm testnet is being run on the Azure cloud.<sup>2</sup>
 
+Swarm uses the [RLPx](RLPx) protocol library.
+
 [1] [https://swarm-guide.readthedocs.io/en/latest/introduction.html](https://swarm-guide.readthedocs.io/en/latest/introduction.html)
 
 [2] [https://blog.ethereum.org/2016/12/15/swarm-alpha-public-pilot-basics-swarm/](https://blog.ethereum.org/2016/12/15/swarm-alpha-public-pilot-basics-swarm/)
+
+[3] https://blog.golemproject.net/why-ethereum-b398df34df9b
