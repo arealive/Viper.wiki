@@ -3,7 +3,7 @@ A security protocol (cryptographic protocol or encryption protocol) is an abstra
 Cryptographic protocols are widely used for secure application-level data transport. A cryptographic protocol usually incorporates at least some of these aspects:
 
 - [Key agreement](Key-agreement-protocol) or establishment
-- Entity authentication
+- [Entity authentication](Authentication-protocol)
 - Symmetric encryption and message authentication material construction
 - Secured application-level data transport
 - Non-repudiation methods
