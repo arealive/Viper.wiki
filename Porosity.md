@@ -1,6 +1,6 @@
-Porosity is a open-source EVM decompiler was designed to make it easier to identify bugs in ethereum smart contracts.
+Porosity is a open-source [EVM](Ethereum-Virtual-Machine) decompiler was designed to make it easier to identify bugs in ethereum smart contracts.
 
-Coming at a time when a string of ethereum hacks have exposed the difficulty of writing secure smart contract code, the decompiler, called Porosity, promises to let developers revert difficult to understand EVM bytecode back to its original state.
+Coming at a time when a string of ethereum hacks have exposed the difficulty of writing [secure smart contract code](Smart-contract-security), the decompiler, called Porosity, promises to let developers revert difficult to understand EVM bytecode back to its original state.
 
 Porosity developer and Comae founder, Matt Suiche, told CoinDesk:
 
