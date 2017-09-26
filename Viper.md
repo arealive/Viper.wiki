@@ -10,7 +10,7 @@ Viper is an experimental programming language that aims for some of the followin
 
 Viper is statically typed.<sup>2</sup>
 
-[Contracts/dapps](Dapps) in Viper are contained within files, with each file being one smart-contract. Files in Viper are similar to classes in object-oriented languages.<sup>3</sup>
+[Contracts/dapps](Dapp) in Viper are contained within files, with each file being one smart-contract. Files in Viper are similar to classes in object-oriented languages.<sup>3</sup>
 
 [1] [https://github.com/Ethereum/Viper](https://github.com/Ethereum/Viper)
 
