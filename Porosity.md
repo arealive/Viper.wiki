@@ -4,6 +4,6 @@ Coming at a time when a string of ethereum hacks have exposed the difficulty of 
 
 Porosity developer and Comae founder, Matt Suiche, told CoinDesk:
 
-    "The initial problem I was trying to solve by writing a decompiler is to be able to have the actual source code, without having access to the actual source code by reverse engineering."<sup>1</sup>
+"The initial problem I was trying to solve by writing a decompiler is to be able to have the actual source code, without having access to the actual source code by reverse engineering."<sup>1</sup>
 
 [1] <https://www.coindesk.com/first-ethereum-decompiler-launches-jp-morgan-quorum-integration/>
