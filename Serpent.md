@@ -2,11 +2,11 @@ Serpent is one of the high-level programming languages used to write [Ethereum c
 
 The intent of the Serpent language is to make programming smart contracts and decetralized applications in Ethereum as easy as programming boring command line apps is in Python. The language is designed to be maximally clean and maximally simple, combining the benefits of a compiled language with an easy-to-use coding experience. Just the logic, and nothing but the logic. Unfortunately, floating point numbers are missing, as are higher-order constructs like list comprehensions and closures, but aside from that Serpent has basically everything that you need.
 
-#### Getting Started
+#### Deprecation
 
-So how do you code in Serpent? The first step is to set up the development and execution environment. To do this, first download two libraries: pyethereum and serpent. The simplest way to download is to either download the zip files from Github and unpack them, or run git clone http://github.com/ethereum/pyethereum and git clone http://github.com/ethereum/serpent. Then, enter the pyethereum directory, and run sudo python setup.py install to install pyethereum to your system, and do the same with serpent.<sup>2</sup>
+In July 2017 Buterin tweeted:
 
-#### 
+> PSA: I now consider Serpent outdated tech; not nearly enough safety protections by current standards. See readme:
 
 From the readme<sup>3</sup>:
 
