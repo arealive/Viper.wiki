@@ -14,7 +14,7 @@ A dapp/contract generally serve four purposes:
 
 - Provide functions to other contracts; essentially serving as a software library.<sup>2</sup>
 
-
+Messages can be sent between dapps using [Whisper](Whisper).
 
 [1] [https://ethereum.stackexchange.com/questions/383/what-is-a-dapp](https://ethereum.stackexchange.com/questions/383/what-is-a-dapp)
 
