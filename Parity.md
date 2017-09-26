@@ -2,7 +2,7 @@ Parity, an Ethereum client is integrated directly into a web browser. It allow t
 
 Parity is a full node wallet, which means that you store the blockchain on your computer. The wallet is available for Ubuntu, OSX, Docker and Windows.<sup>1</sup>
 
-###Multi-sig exploit###
+### Multi-sig exploit
 
 On July 19 the ethereum community was warned that the Parity client version 1.5 and above contained a critical vulnerability in the multi-signature wallet feature. Further, a group of multi-signature “black hat exploiters” has managed to drain 150,000 ether from multi-sig wallets and ICO projects...
 
