@@ -11,6 +11,7 @@ If you are building a business that needs to have maximum uptime guarantees to t
 More clients were built including:
 
 - [Parity](Parity) a full-node wallet and dapp browser that integrates into a web browser.
+
 - [testrpc](Testrpc) a developer friendly client<sup>2</sup>
 
 [1] [https://ethereum.org/cli](https://ethereum.org/cli)
