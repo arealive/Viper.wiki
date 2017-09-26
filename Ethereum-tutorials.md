@@ -13,3 +13,5 @@
 [JP Morgan Chase Quorum examples](https://github.com/jpmorganchase/quorum-examples/tree/master/examples/7nodes)
 
 [Pyethereum and Serpent Programming Guide](https://blog.ethereum.org/2014/04/10/pyethereum-and-serpent-programming-guide)
+
+https://www.mikeshultz.com/deploying-ethereum-viper-smart-contract.html
