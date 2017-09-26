@@ -2,6 +2,8 @@ Secret sharing (also called secret splitting) refers to methods for distributing
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Secretsharing_3-point.svg/200px-Secretsharing_3-point.svg.png)
 
+In the image above, each secret share is a plane, and the secret is the point at which three shares intersect. Two shares yield only a line intersection.
+
 #### See also
 
 [Protocol](Protocol)
