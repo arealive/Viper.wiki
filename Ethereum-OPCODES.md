@@ -1,4 +1,4 @@
-    0s: Stop and Arithmetic Operations
+0s: Stop and Arithmetic Operations
 
     0x00    STOP        Halts execution
     0x01    ADD         Addition operation
