@@ -1,4 +1,4 @@
-PyEthereum implements the core library, featuring the [blockchain](Ethereum-blockchain), the [ethereum virtual machine](Ethereum-Virtual-Machine), and [Ethereum mining](Ethereum-mining).<sup>1</sup>
+PyEthereum is the Python core library of the Ethereum project, featuring the [blockchain](Ethereum-blockchain), the [EVM](Ethereum-Virtual-Machine), and [Ethereum mining](Ethereum-mining).<sup>1</sup>
 
 #### Criticism
 
