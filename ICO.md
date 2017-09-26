@@ -6,4 +6,8 @@ Some high profile ICOs: Storj, raising $30m for their decentralized cloud storag
 
 But, we also can’t forget most recently, Bancor, who raised an astounding $140m in just a few hours. <sup>1</sup>
 
+Ethereum is (as of 2017) the leading blockchain platform for initial coin offering project with over 50% market share.<sup>2</sup>
+
 [1] [https://medium.com/blockchannel/understanding-the-ethereum-ico-token-hype-429481278f45](https://medium.com/blockchannel/understanding-the-ethereum-ico-token-hype-429481278f45)
+
+[2] [https://en.wikipedia.org/wiki/Ethereum#Proposed_uses](https://en.wikipedia.org/wiki/Ethereum#Proposed_uses)
