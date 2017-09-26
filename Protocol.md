@@ -5,7 +5,7 @@ Cryptographic protocols are widely used for secure application-level data transp
 - [Key agreement](Key-agreement-protocol) or establishment
 - [Entity authentication](Authentication-protocol)
 - [Symmetric encryption and message authentication](Symmetric-encryption-message-authentication) material construction
-- Secured application-level data transport
+- [Secured application-level data](Secured-application-level-data) transport
 - Non-repudiation methods
 - Secret sharing methods
 - Secure multi-party computation
