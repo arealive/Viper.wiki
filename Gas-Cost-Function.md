@@ -1,5 +1,5 @@
 
-    Operation   Gas     Function
+    Operation   	Gas     	Function
     step 		1 	Default amount of gas to pay for an execution cycle.
     stop  		0 	Nothing paid for the SUICIDE operation.
     sha3  		20  	Paid for a SHA3 operation.
