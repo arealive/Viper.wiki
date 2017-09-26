@@ -2,4 +2,9 @@ Parity, an Ethereum client is integrated directly into a web browser. It allow t
 
 Parity is a full node wallet, which means that you store the blockchain on your computer. The wallet is available for Ubuntu, OSX, Docker and Windows.
 
+**External links**
+***
+[Installing and using the Parity Wallet]()
+
+
 [1] [https://www.cryptocompare.com/wallets/guides/how-to-use-the-parity-ethereum-wallet/](https://www.cryptocompare.com/wallets/guides/how-to-use-the-parity-ethereum-wallet/)
