@@ -13,6 +13,7 @@ The essential idea of Adi Shamir's threshold scheme is that 2 points are suffici
 One can draw an infinite number of polynomials of degree 2 through 2 points. 3 points are required to define a unique polynomial of degree 2. This image is for illustration purposes only — Shamir's scheme uses polynomials over a finite field, not representable on a 2-dimensional plane.
 
 [1] https://en.wikipedia.org/wiki/Secret_sharing
+
 [2] https://en.wikipedia.org/wiki/Shamir%27s_Secret_Sharing
 
 #### See also
