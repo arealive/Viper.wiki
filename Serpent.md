@@ -12,6 +12,8 @@ From the readme:
 
 > Being a low-level language, Serpent is NOT RECOMMENDED for building applications unless you really really know what you're doing. The creator recommends Solidity as a default choice, LLL if you want close-to-the-metal optimizations, or Viper if you like its features though it is still experimental. <sup>3</sup>
 
+#### References
+
 [1] [https://github.com/ethereum/wiki/wiki/Serpent](https://github.com/ethereum/wiki/wiki/Serpent)
 
 [2] https://twitter.com/VitalikButerin/status/886400133667201024
