@@ -4,5 +4,10 @@ Ethereum miners are free to ignore transactions whose gas price limit is too low
 
 The more complex the commands you wish to execute, the more gas (and Ether) you have to pay.<sup>1</sup>
 
+Ethereum contracts can run instruction sets that are much more capable than those available to a bitcoin script...Bitcoin scripts are purposefully not turing complete – they were designed to verify values (signatures, for example) in a small, standard set of transaction types.
+
+Because of the volatile and rapidly-changing nature of Ether pricing, it would be difficult to place an execution cost on a smart contract using Ether. To subdue the uncertainty of Ether pricing, the Ethereum protocol allows a transaction initiator to specify their own gas price as a bid to have their application run on the Ethereum Virtual Machine (EVM).<sup>2</sup>
+
 [1] [https://www.cryptocompare.com/coins/guides/what-is-the-gas-in-ethereum/](https://www.cryptocompare.com/coins/guides/what-is-the-gas-in-ethereum/)
 
+[2] [https://what-is-ethereum.org/2017/07/14/what-is-gas-in-ethereum/](https://what-is-ethereum.org/2017/07/14/what-is-gas-in-ethereum/)
