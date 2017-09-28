@@ -11,4 +11,5 @@ costs associated with contracting.”<sup>2</sup>
 
 
 [1] [https://en.wikipedia.org/wiki/Smart_contract](https://en.wikipedia.org/wiki/Smart_contract)
-[2] [https://holytransaction.com/blog/2015/10/smart-contracts-as-new-laws-better-handle-with-care.html]
+
+[2] https://holytransaction.com/blog/2015/10/smart-contracts-as-new-laws-better-handle-with-care.html
