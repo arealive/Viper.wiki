@@ -1,7 +1,7 @@
 Dagger Hashimoto is a proposed spec for the mining algorithm for Ethereum 1.0. Dagger Hashimoto aims to simultaneously satisfy two goals:
 
 - [ASIC-resistance](ASIC-resistance)
-- [Ethereum-light-client)](Light client) verifiability
+- [Light client](Ethereum-light-client) verifiability
 
 With an additional modification, we also specify how to fulfill a third goal if desired, but at the cost of additional complexity:
 
